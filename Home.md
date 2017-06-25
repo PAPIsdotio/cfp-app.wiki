@@ -21,13 +21,15 @@ After installing the ruby and rails install Postgres database - https://help.ubu
 import the cfp app using git clone command 
 (first, install git if not installed - https://www.digitalocean.com/communit...) –
 
-After cloning file to local system run cd cfp-app command run the following commands
-bundle install
+After cloning file to local system run cd cfp-app command run the following command
+`bundle install`
+
 NOTE: You may need to install Qt/qmake to get Capybara to work you will get the install command in suggestions.
 
-
 Create and migrate database using 
-bundle exec rake db:create db:migrate db:seed
+`bundle exec rake db:create db:migrate db:seed`
+
 there could be errors try to alter the superuser 
 
 In end run rails s command to run app locally 
+( you can also refer to this video to see how to run app locally https://www.youtube.com/watch?v=ysQxu7x8I3o&t=281s )
