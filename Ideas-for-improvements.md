@@ -16,5 +16,5 @@ Other ideas / nice to have:
 - How to get CfP notifications sent to a custom email address? configured in Heroku? (doesn’t seem to be in the code)
 - Remove ability to add more than 1 speaker
 - Add ability to upload pdf paper?
-- Add ability to upload slides (which should be sent to Google Drive) and specify info regarding talk (see Wufoo form: permission to share slides, etc.)
+- Add ability to upload slides (which should be sent to Google Drive) and specify info regarding talk (see Wufoo form: permission to share slides, interested in proceedings, etc.)
 - Make Tags compulsory
