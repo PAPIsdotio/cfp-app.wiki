@@ -10,6 +10,7 @@ Priority:
 
 Other ideas / nice to have:
 
+- Add photo of a speaker on stage, on the main page where the guidelines are
 - Customize "CFPApp" in the top left corner to "PAPIs CfP"
 - Send email confirmation after proposal was submitted
 - Find how we can customize text on http://cfp.papis.io/events/connect-sao-paulo-2017/proposals/new such as “What is your talk about?” and “Provide a concise description for the program […]”, so that it matches our indications in the guidelines; remind author that presentation is 20' when they write outline; exact text TBD later.
