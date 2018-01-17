@@ -6,3 +6,4 @@ SaaS:
 Open source:
 
 * http://read.seas.harvard.edu/~kohler/hotcrp/
+* https://github.com/nicmarti/cfp-devoxx/
