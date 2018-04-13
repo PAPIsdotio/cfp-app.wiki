@@ -1,3 +1,5 @@
+Implement improvements either on RubyCentral or Devoxx app. Another idea would be to use https://developer.typeform.com/ (and integrate their SDK) for easy customization of the form?
+
 Priority:
 
 - Login:
