@@ -1,7 +1,10 @@
 SaaS:
 
-* https://dryfta.com/abstract-management-peer-reviews/
-* aconf.org
+* [Dryfta](https://dryfta.com/abstract-management-peer-reviews/)
+* [Aconf](https://www.aconf.org/) ("Academic Conference Professional")
+* [Papercall](https://www.papercall.io/)
+   * Can’t customize form, its items, labels and descriptions
+   * “Talk Format” and “Audience Level” are pretty cool
 
 Open source:
 
