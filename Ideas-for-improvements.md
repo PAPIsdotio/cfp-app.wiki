@@ -8,8 +8,11 @@ Priority:
 - Make public comments anonymous. Change name to "Reviewers Comments".
 - Only show the graph with history of number of submissions to admins (not to general public)?
 
+
 Other ideas / nice to have:
 
+- Send reminders to reviewers
+- Add dropdown menus to ask how technical presentation is, and if it includes a demo (which?)
 - Add photo of a speaker on stage, on the main page where the guidelines are
 - Customize "CFPApp" in the top left corner to "PAPIs CfP"
 - Send email confirmation after proposal was submitted
