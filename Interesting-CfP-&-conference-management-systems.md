@@ -10,3 +10,4 @@ Open source:
 
 * http://read.seas.harvard.edu/~kohler/hotcrp/
 * https://github.com/nicmarti/cfp-devoxx/
+* https://github.com/cfpio/callForPapers/
