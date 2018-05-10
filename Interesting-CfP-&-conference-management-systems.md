@@ -1,8 +1,8 @@
 SaaS:
 
-* [Dryfta](https://dryfta.com/abstract-management-peer-reviews/)
-* [Aconf](https://www.aconf.org/) ("Academic Conference Professional")
-* [Papercall](https://www.papercall.io/)
+* [Dryfta](https://dryfta.com/abstract-management-peer-reviews/) - $229 per month
+* [Aconf](https://www.aconf.org/) ("Academic Conference Professional") - complete conference solution (too many features)
+* [Papercall](https://www.papercall.io/) - $500 per event
    * Can’t customize form, its items, labels and descriptions
    * “Talk Format” and “Audience Level” are pretty cool
    * “Elevator pitch” is the “abstract”
