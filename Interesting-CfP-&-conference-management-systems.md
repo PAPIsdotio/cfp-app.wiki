@@ -25,3 +25,4 @@ Open source:
 * http://read.seas.harvard.edu/~kohler/hotcrp/
 * https://github.com/nicmarti/cfp-devoxx/
 * https://github.com/cfpio/callForPapers/
+* https://github.com/HaughtCodeworks/cfp-app: The authors of the cfp-app we're currently using (from RubyCentral) made significant changes to it — and they are so significant that they moved it to that new repo. What's interesting is that [HaughtCodeworks](https://haughtcodeworks.com/) is a web dev agency, so we could potentially hire them for customizations of the app, and they would be the best people to do them...
