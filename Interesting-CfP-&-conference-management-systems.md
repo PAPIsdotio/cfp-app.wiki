@@ -1,5 +1,6 @@
 SaaS:
 
+* [Easychair](https://easychair.org/) - free
 * [Dryfta](https://dryfta.com/abstract-management-peer-reviews/) - $229 per month
 * [Aconf](https://www.aconf.org/) ("Academic Conference Professional") - complete conference solution (too many features)
 * [Papercall](https://www.papercall.io/) - $500 per event
