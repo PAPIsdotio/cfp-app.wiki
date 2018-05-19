@@ -24,5 +24,16 @@ Open source:
 
 * http://read.seas.harvard.edu/~kohler/hotcrp/
 * https://github.com/nicmarti/cfp-devoxx/
+    * Clever Cloud can offer hosting and set up in exchange for sponsorship (logo... maybe something else?)
+    * steps for set-up:
+        * Change conf name
+        * Deactivate or configure social logins
 * https://github.com/cfpio/callForPapers/
 * https://github.com/HaughtCodeworks/cfp-app: The authors of the cfp-app we're currently using (from RubyCentral) made significant changes to it — and they are so significant that they moved it to that new repo. What's interesting is that [HaughtCodeworks](https://haughtcodeworks.com/) is a web dev agency, so we could potentially hire them for customizations of the app, and they would be the best people to do them...
+* cfp.io:
+   * blind reviews not possible
+   * tracks and formats (with duration) can be customized
+   * no public comment feature
+   * change “call for papers” to “call for proposals”
+   * how can we submit a paper? (i.e. a PDF… give an example from our proceedings)
+   * need somewhere to give additional details
