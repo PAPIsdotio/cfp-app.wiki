@@ -1,4 +1,4 @@
-You need to have installed the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#staying-up-to-date) on your machine.
+The information below applies to the app running in production on Heroku. You need to have installed the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#staying-up-to-date) on your machine.
 
 Launch Heroku console from your machine:
 
