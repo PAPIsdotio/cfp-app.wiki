@@ -1,0 +1,2 @@
+1. Go to the [Events Admin page](http://cfp.papis.io/admin/events) (as an admin) and click on "Add Event". Dates can be found in the CfP guidelines, which should be on [PAPIs' GitHub](https://github.com/PAPIsdotio/)
+2. Update “guidelines”, “proposal tags”, “review tags”, “fields” and “speaker notifications” in new CfP. Make sure that the dates mentioned in “speaker notifications” are correct. Use [PAPIs '18 CFP](http://cfp.papis.io/events/2018) as reference.
