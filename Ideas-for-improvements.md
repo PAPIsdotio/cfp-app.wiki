@@ -2,6 +2,7 @@ Implement improvements either on RubyCentral or Devoxx app. Another idea would b
 
 Other ideas / nice to have:
 
+- Add new user to Mailchimp
 - Add drop down menu for authors to indicate who's the main audience for their talk.
 - Make public comments anonymous. Change name to "Reviewers Comments".
 - Only show the graph with history of number of submissions to admins (not to general public)?
